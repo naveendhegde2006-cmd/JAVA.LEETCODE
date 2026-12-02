@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0031-next-permutation) |
@@ -181,6 +182,7 @@
 | [0006-zigzag-conversion](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0171-excel-sheet-column-number) |
@@ -783,6 +785,7 @@
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0014-longest-common-prefix) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Rolling Hash
