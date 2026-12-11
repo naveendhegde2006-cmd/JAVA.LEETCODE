@@ -179,6 +179,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/2367-number-of-arithmetic-triplets) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3884-first-matching-character-from-both-ends](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -233,6 +234,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
