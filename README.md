@@ -935,4 +935,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
