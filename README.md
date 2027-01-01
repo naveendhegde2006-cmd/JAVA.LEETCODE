@@ -544,6 +544,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0278-first-bad-version) |
 | [0611-valid-triangle-number](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0633-sum-of-square-numbers) |
 | [0713-subarray-product-less-than-k](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0713-subarray-product-less-than-k) |
@@ -846,6 +847,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1095-find-in-mountain-array) |
 ## Design
 |  |
