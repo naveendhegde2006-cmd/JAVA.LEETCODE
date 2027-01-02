@@ -214,6 +214,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1796-second-largest-digit-in-a-string](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/2024-maximize-the-confusion-of-an-exam) |
@@ -269,6 +270,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1796-second-largest-digit-in-a-string](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/naveendhegde2006-cmd/JAVA.LEETCODE/tree/master/2295-replace-elements-in-an-array) |
